@@ -1,0 +1,140 @@
+body {
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.principal {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+}
+
+.topo {
+    flex: 1;
+    color: white;
+}
+
+.texto h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+  
+}
+
+#juros {
+    color: #0077ff;
+}
+
+.texto p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+.saiba {
+    width: 400px;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: #0077ff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+  
+}
+
+
+.saiba::after {
+    content: "➜";
+    margin-left: 10px;
+    font-size: 18px;
+}
+
+.saiba:hover {
+    background-color: #0077ff;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    width: 380px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.campos form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.botoes {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.botoes button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    background-color: #0077ff;
+    color: white;
+}
+
+.botoes button:hover {
+    background-color: #0077ff;
+}
+
+#resultado {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+    color: #222;
+}
+
+@media (max-width: 900px) {
+    .principal {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .texto p {
+        max-width: 100%;
+    }
+
+    .texto h1 {
+        font-size: 45px;
+    }
+}

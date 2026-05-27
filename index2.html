@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Calculador de Juros — Explicação</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+    <h1>Juros Simples e Juros Compostos</h1>
+
+    <section>
+        <h2>O que é juros?</h2>
+        <p>Juros são a remuneração pelo uso de um capital (valor emprestado ou investido) durante um determinado
+            período. Para calcular juros precisamos de três dados básicos:</p>
+        <ul>
+            <li><strong>Capital (C):</strong> valor inicial.</li>
+            <li><strong>Taxa (i):</strong> taxa por período (em decimal, por exemplo 5% = 0.05).</li>
+            <li><strong>Períodos (n):</strong> número de períodos (anos, meses etc.).</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Juros Simples</h2>
+        <p>No regime de juros simples, os juros são calculados sempre sobre o capital inicial. As fórmulas principais
+            são:</p>
+        <p>$J = C \cdot i \cdot n$</p>
+        <p>$M = C + J = C\,(1 + i\,n)$</p>
+        <p>Onde:</p>
+        <ul>
+            <li><strong>J</strong> é o valor dos juros acumulados;</li>
+            <li><strong>M</strong> é o montante (capital + juros).</li>
+        </ul>
+        <div class="example">
+            <strong>Exemplo:</strong> C = 1000, i = 5% = 0.05, n = 2 períodos.
+            <br>J = 1000 × 0.05 × 2 = 100
+            <br>M = 1000 + 100 = 1100
+        </div>
+    </section>
+
+    <section>
+        <h2>Juros Compostos</h2>
+        <p>No regime de juros compostos, os juros de cada período são incorporados ao capital, e no período seguinte os
+            juros incidem sobre o novo montante. As fórmulas principais são:</p>
+        <p>$M = C\,(1 + i)^{n}$</p>
+        <p>$J = M - C = C\,\big((1+i)^{n} - 1\big)$</p>
+        <p>Onde a potência representa a capitalização dos juros ao longo dos períodos.</p>
+        <div class="example">
+            <strong>Exemplo:</strong> C = 1000, i = 5% = 0.05, n = 2 períodos.
+            <br>M = 1000 × (1.05)<sup>2</sup> = 1000 × 1.1025 = 1102.50
+            <br>J = 1102.50 − 1000 = 102.50
+        </div>
+    </section>
+
+    <section>
+        <h2>Quando usar cada um?</h2>
+        <ul>
+            <li>Juros simples: cenários curtos ou contratos que explicitamente definem juros apenas sobre o capital
+                inicial.</li>
+            <li>Juros compostos: mais comum em investimentos e financiamentos reais, onde os juros acumulam ao longo do
+                tempo.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Dica prática</h2>
+        <p>Lembre sempre de converter a taxa percentual para decimal antes de usar as fórmulas (ex.: 12% → 0.12).
+            Verifique também se a unidade da taxa e do tempo coincidem (taxa mensal com número de meses, taxa anual com
+            anos).</p>
+    </section>
+
+</body>
+
+</html>

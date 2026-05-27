@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculadora de Juros</title>
+</head>
+
+<body>
+
+    <div class="principal">
+
+        <section class="topo">
+
+            <div class="texto">
+
+                <h1>
+                    Calculadora de 
+                    <span id="juros">Juros</span>
+                </h1>
+
+                <p>
+                    Simule seus investimentos ou empréstimos de forma rápida e fácil
+                    com nossa calculadora de juros.
+                </p>
+
+                <a href="index2.html" target="_blank" rel="noopener noreferrer">
+                    <button class="saiba">
+                        Saiba mais sobre juros
+                    </button>
+                </a>
+
+            </div>
+
+        </section>
+
+        <div class="container">
+
+            <h2>Calculadora de Juros</h2>
+
+            <div class="campos">
+
+                <form>
+
+                    <label for="capital">Capital:</label>
+                    <input type="number" id="capital" placeholder="Digite o capital">
+
+                    <label for="taxa">Taxa de Juros (%):</label>
+                    <input type="number" id="taxa" placeholder="Digite a taxa">
+
+                    <label for="tempo">Tempo (anos):</label>
+                    <input type="number" id="tempo" placeholder="Digite o tempo">
+
+                    <label for="tipo">Tipo de Juros:</label>
+
+                    <select id="tipo">
+                        <option value="simples">Juros Simples</option>
+                        <option value="composto">Juros Compostos</option>
+                    </select>
+
+                    <div class="botoes">
+
+                        <button type="button" onclick="calcularJuros()">
+                            Calcular
+                        </button>
+
+                        <button type="button" onclick="limparCalculos()">
+                            Novo Cálculo
+                        </button>
+
+                    </div>
+
+                    <p id="resultado"></p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
